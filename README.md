@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.12_|_3.15-3776AB?logo=python&logoColor=white">
   <img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-3.4-189FDD">
   <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-1.9-F7931E?logo=scikitlearn&logoColor=white">
   <img alt="pandas" src="https://img.shields.io/badge/pandas-3.1-150458?logo=pandas&logoColor=white">
@@ -166,7 +166,7 @@ Une variante à 13 modèles binaires « un contre tous », capable de répondre 
 
 ## Démarrage rapide
 
-**Prérequis :** Python 3.12. Les modèles entraînés sont fournis : aucune donnée n'est nécessaire pour l'inférence.
+**Prérequis :** Python 3.12 ou plus récent (testé en 3.12 et 3.15). Les modèles entraînés sont fournis : aucune donnée n'est nécessaire pour l'inférence.
 
 ```bash
 git clone https://github.com/ngleko/network-intrusion-detection-ml.git
@@ -273,7 +273,7 @@ network-intrusion-detection-ml/
 
 - **73 tests** `pytest`, exécutés en quelques secondes. Sur des **données synthétiques** au format du dataset : ordre et proportions du découpage, absence de ligne partagée entre jeux, retrait des doublons, métriques, règle de sélection, refus de réévaluer le test, benchmarks B et C, protocole complet d'entraînement. Sur les **modèles livrés** : les 16 exemples redonnent leur prédiction et leur score, les entrées invalides sont refusées, l'API répond comme attendu.
 - **Couverture** : 97 % pour la préparation des données, 90 % pour l'entraînement, 100 % pour l'API.
-- **Intégration continue** à chaque push : lint et formatage (Ruff), tests avec couverture, inférence sur les exemples, validation des notebooks, construction de l'image Docker puis test de l'API dans le conteneur, recherche de secrets dans tout l'historique (Gitleaks).
+- **Intégration continue** à chaque push : lint et formatage (Ruff), tests avec couverture sous Python 3.12 et 3.15, inférence sur les exemples, validation des notebooks, construction de l'image Docker puis test de l'API dans le conteneur, recherche de secrets dans tout l'historique (Gitleaks).
 - **Reproductibilité** : tous les réglages dans `nids/config.py`, découpage sans hasard, graine fixe, dépendances épinglées et suivies par Dependabot, fiche de chaque modèle (configuration, versions, métriques) dans `models/`.
 
 ```bash

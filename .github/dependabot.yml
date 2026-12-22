@@ -18,3 +18,7 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    ignore:
+      # la version de Python de l'image change avec celle de la CI, pas seule
+      - dependency-name: python
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]

@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: "3.15"
       - run: pip install ruff==0.17.8
       - name: ruff check
         run: ruff check --output-format=github .
@@ -29,13 +29,17 @@ jobs:
         run: ruff format --check .
 
   test:
-    name: Tests
+    name: Tests (Python ${{ matrix.python-version }})
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.15"]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python-version }}
           cache: pip
           cache-dependency-path: requirements*.txt
       - run: pip install -r requirements-dev.txt
@@ -47,7 +51,7 @@ jobs:
         run: python -c "import glob, nbformat; [nbformat.validate(nbformat.read(f, as_version=4)) for f in glob.glob('notebooks/*.ipynb')]"
       - uses: actions/upload-artifact@v7
         with:
-          name: coverage
+          name: coverage-${{ matrix.python-version }}
           path: coverage.xml
 
   docker:
