@@ -66,7 +66,7 @@ def make_model(name: str, params: dict, spw: float):
         return make_pipeline(
             FunctionTransformer(slog32),
             StandardScaler(),
-            LogisticRegression(C=p.get("C", 1.0), class_weight="balanced", max_iter=300),
+            LogisticRegression(alpha=1 / p.get("C", 1.0), class_weight="balanced", max_iter=300),
         )
 
     if name == "rf":
