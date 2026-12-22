@@ -1,0 +1,56 @@
+{
+  "protocole": "C — fichiers DDoS et attaques web entièrement en test, jamais vus à l'entraînement",
+  "fichiers_mis_de_cote": [
+    "DDoS-Friday",
+    "WebAttacks-Thursday"
+  ],
+  "modele": "xgb",
+  "params": {
+    "learning_rate": 0.1,
+    "max_depth": 6,
+    "n_estimators": 300,
+    "scale_pos_weight": "ratio"
+  },
+  "tailles": {
+    "train": 1438395,
+    "val": 350175,
+    "test": 443236
+  },
+  "metriques": {
+    "f1_macro": 0.8443408314130174,
+    "recall_attaques": 0.6260362485306207,
+    "precision_attaques": 0.9787395048827069,
+    "taux_fausses_alertes": 0.005653525148604665,
+    "recall_moyen_par_type": 0.8049383221324345,
+    "recall_min_par_type": 0.6217679316324777,
+    "pr_auc": 0.9022684408703616,
+    "roc_auc": 0.9534146163805537,
+    "tn": 311309,
+    "fp": 1770,
+    "fn": 48674,
+    "tp": 81483
+  },
+  "per_type": {
+    "DDoS": {
+      "n": 128014,
+      "detectees": 79595,
+      "recall": 0.6217679316324777
+    },
+    "Web Attack - Brute Force": {
+      "n": 1470,
+      "detectees": 1274,
+      "recall": 0.8666666666666667
+    },
+    "Web Attack - Sql Injection": {
+      "n": 21,
+      "detectees": 10,
+      "recall": 0.47619047619047616
+    },
+    "Web Attack - XSS": {
+      "n": 652,
+      "detectees": 604,
+      "recall": 0.9263803680981595
+    }
+  },
+  "secondes": 182.6
+}

@@ -1,0 +1,376 @@
+{
+  "modele": "xgb",
+  "params": {
+    "learning_rate": 0.1,
+    "max_depth": 6,
+    "n_estimators": 300,
+    "scale_pos_weight": "ratio"
+  },
+  "evalue_sur": "validation",
+  "importance_modele_final_top5": [
+    [
+      "Bwd Packet Length Std",
+      0.5542
+    ],
+    [
+      "Avg Packet Size",
+      0.1191
+    ],
+    [
+      "PSH Flag Count",
+      0.0576
+    ],
+    [
+      "Bwd Packets/s",
+      0.0405
+    ],
+    [
+      "Fwd IAT Std",
+      0.0392
+    ]
+  ],
+  "variantes": {
+    "toutes les features": {
+      "features_retirees": [],
+      "metriques": {
+        "f1_macro": 0.996883197553457,
+        "recall_attaques": 0.9952078457595007,
+        "precision_attaques": 0.9942475412878085,
+        "taux_fausses_alertes": 0.0010489593308316218,
+        "recall_moyen_par_type": 0.9129030585103739,
+        "recall_min_par_type": 0.11304347826086956,
+        "pr_auc": 0.9981073894691632,
+        "roc_auc": 0.9993563342634254,
+        "tn": 295221,
+        "fp": 310,
+        "fn": 258,
+        "tp": 53580
+      },
+      "per_type": {
+        "Bot": {
+          "n": 230,
+          "detectees": 26,
+          "recall": 0.11304347826086956
+        },
+        "DDoS": {
+          "n": 20483,
+          "detectees": 20480,
+          "recall": 0.9998535370795294
+        },
+        "DoS GoldenEye": {
+          "n": 1645,
+          "detectees": 1637,
+          "recall": 0.9951367781155015
+        },
+        "DoS Hulk": {
+          "n": 27655,
+          "detectees": 27649,
+          "recall": 0.999783041041403
+        },
+        "DoS Slowhttptest": {
+          "n": 837,
+          "detectees": 806,
+          "recall": 0.9629629629629629
+        },
+        "DoS slowloris": {
+          "n": 862,
+          "detectees": 862,
+          "recall": 1.0
+        },
+        "FTP-Patator": {
+          "n": 949,
+          "detectees": 949,
+          "recall": 1.0
+        },
+        "Heartbleed": {
+          "n": 1,
+          "detectees": 0,
+          "recall": 0.0
+        },
+        "Infiltration": {
+          "n": 5,
+          "detectees": 5,
+          "recall": 1.0
+        },
+        "PortScan": {
+          "n": 313,
+          "detectees": 313,
+          "recall": 1.0
+        },
+        "SSH-Patator": {
+          "n": 515,
+          "detectees": 515,
+          "recall": 1.0
+        },
+        "Web Attack - Brute Force": {
+          "n": 236,
+          "detectees": 236,
+          "recall": 1.0
+        },
+        "Web Attack - Sql Injection": {
+          "n": 3,
+          "detectees": 1,
+          "recall": 0.3333333333333333
+        },
+        "Web Attack - XSS": {
+          "n": 104,
+          "detectees": 101,
+          "recall": 0.9711538461538461
+        }
+      },
+      "top5_importance": [
+        [
+          "Bwd Packet Length Std",
+          0.4446
+        ],
+        [
+          "Avg Packet Size",
+          0.1564
+        ],
+        [
+          "Fwd Act Data Packets",
+          0.0797
+        ],
+        [
+          "PSH Flag Count",
+          0.0727
+        ],
+        [
+          "Idle Mean",
+          0.0445
+        ]
+      ]
+    },
+    "sans Bwd Packet Length Std": {
+      "features_retirees": [
+        "Bwd Packet Length Std"
+      ],
+      "metriques": {
+        "f1_macro": 0.9969380708359665,
+        "recall_attaques": 0.995300716965712,
+        "precision_attaques": 0.9943403228799407,
+        "taux_fausses_alertes": 0.0010320406319472408,
+        "recall_moyen_par_type": 0.9133375105577293,
+        "recall_min_par_type": 0.11304347826086956,
+        "pr_auc": 0.9980919709555124,
+        "roc_auc": 0.9993550879400148,
+        "tn": 295226,
+        "fp": 305,
+        "fn": 253,
+        "tp": 53585
+      },
+      "per_type": {
+        "Bot": {
+          "n": 230,
+          "detectees": 26,
+          "recall": 0.11304347826086956
+        },
+        "DDoS": {
+          "n": 20483,
+          "detectees": 20480,
+          "recall": 0.9998535370795294
+        },
+        "DoS GoldenEye": {
+          "n": 1645,
+          "detectees": 1637,
+          "recall": 0.9951367781155015
+        },
+        "DoS Hulk": {
+          "n": 27655,
+          "detectees": 27649,
+          "recall": 0.999783041041403
+        },
+        "DoS Slowhttptest": {
+          "n": 837,
+          "detectees": 810,
+          "recall": 0.967741935483871
+        },
+        "DoS slowloris": {
+          "n": 862,
+          "detectees": 862,
+          "recall": 1.0
+        },
+        "FTP-Patator": {
+          "n": 949,
+          "detectees": 949,
+          "recall": 1.0
+        },
+        "Heartbleed": {
+          "n": 1,
+          "detectees": 1,
+          "recall": 1.0
+        },
+        "Infiltration": {
+          "n": 5,
+          "detectees": 5,
+          "recall": 1.0
+        },
+        "PortScan": {
+          "n": 313,
+          "detectees": 313,
+          "recall": 1.0
+        },
+        "SSH-Patator": {
+          "n": 515,
+          "detectees": 515,
+          "recall": 1.0
+        },
+        "Web Attack - Brute Force": {
+          "n": 236,
+          "detectees": 236,
+          "recall": 1.0
+        },
+        "Web Attack - Sql Injection": {
+          "n": 3,
+          "detectees": 1,
+          "recall": 0.3333333333333333
+        },
+        "Web Attack - XSS": {
+          "n": 104,
+          "detectees": 101,
+          "recall": 0.9711538461538461
+        }
+      },
+      "top5_importance": [
+        [
+          "Bwd Packet Length Mean",
+          0.3705
+        ],
+        [
+          "Avg Packet Size",
+          0.1777
+        ],
+        [
+          "Fwd Act Data Packets",
+          0.0867
+        ],
+        [
+          "PSH Flag Count",
+          0.0686
+        ],
+        [
+          "Idle Mean",
+          0.0467
+        ]
+      ]
+    },
+    "sans les 5 plus importantes": {
+      "features_retirees": [
+        "Bwd Packet Length Std",
+        "Avg Packet Size",
+        "PSH Flag Count",
+        "Bwd Packets/s",
+        "Fwd IAT Std"
+      ],
+      "metriques": {
+        "f1_macro": 0.9967737938231331,
+        "recall_attaques": 0.9951521230357739,
+        "precision_attaques": 0.993933659839715,
+        "taux_fausses_alertes": 0.0011064829070385172,
+        "recall_moyen_par_type": 0.9124686064630186,
+        "recall_min_par_type": 0.11304347826086956,
+        "pr_auc": 0.9979966984024461,
+        "roc_auc": 0.9992942671690304,
+        "tn": 295204,
+        "fp": 327,
+        "fn": 261,
+        "tp": 53577
+      },
+      "per_type": {
+        "Bot": {
+          "n": 230,
+          "detectees": 26,
+          "recall": 0.11304347826086956
+        },
+        "DDoS": {
+          "n": 20483,
+          "detectees": 20480,
+          "recall": 0.9998535370795294
+        },
+        "DoS GoldenEye": {
+          "n": 1645,
+          "detectees": 1637,
+          "recall": 0.9951367781155015
+        },
+        "DoS Hulk": {
+          "n": 27655,
+          "detectees": 27649,
+          "recall": 0.999783041041403
+        },
+        "DoS Slowhttptest": {
+          "n": 837,
+          "detectees": 802,
+          "recall": 0.9581839904420549
+        },
+        "DoS slowloris": {
+          "n": 862,
+          "detectees": 862,
+          "recall": 1.0
+        },
+        "FTP-Patator": {
+          "n": 949,
+          "detectees": 949,
+          "recall": 1.0
+        },
+        "Heartbleed": {
+          "n": 1,
+          "detectees": 1,
+          "recall": 1.0
+        },
+        "Infiltration": {
+          "n": 5,
+          "detectees": 5,
+          "recall": 1.0
+        },
+        "PortScan": {
+          "n": 313,
+          "detectees": 313,
+          "recall": 1.0
+        },
+        "SSH-Patator": {
+          "n": 515,
+          "detectees": 515,
+          "recall": 1.0
+        },
+        "Web Attack - Brute Force": {
+          "n": 236,
+          "detectees": 236,
+          "recall": 1.0
+        },
+        "Web Attack - Sql Injection": {
+          "n": 3,
+          "detectees": 1,
+          "recall": 0.3333333333333333
+        },
+        "Web Attack - XSS": {
+          "n": 104,
+          "detectees": 101,
+          "recall": 0.9711538461538461
+        }
+      },
+      "top5_importance": [
+        [
+          "Bwd Packet Length Mean",
+          0.4398
+        ],
+        [
+          "Fwd Packet Length Max",
+          0.123
+        ],
+        [
+          "Fwd Packets Length Total",
+          0.0532
+        ],
+        [
+          "Idle Mean",
+          0.0488
+        ],
+        [
+          "Bwd Packets Length Total",
+          0.0389
+        ]
+      ]
+    }
+  },
+  "secondes": 500.9
+}

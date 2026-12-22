@@ -1,0 +1,61 @@
+{
+  "ovr_setting": "One-vs-rest, weight capped at 100",
+  "totals": {
+    "multiclass": {
+      "attacks": 67306.0,
+      "right type": 64747.0,
+      "missed by stage 1": 523.0,
+      "flagged, unknown": 0.0,
+      "flagged, wrong type": 2036.0,
+      "right type rate": 0.9619796154874751,
+      "wrong type rate": 0.030249903426143285,
+      "benign flagged and named": 380.0,
+      "benign flagged unknown": 0.0
+    },
+    "one_vs_rest": {
+      "attacks": 67306.0,
+      "right type": 64799.0,
+      "missed by stage 1": 523.0,
+      "flagged, unknown": 324.0,
+      "flagged, wrong type": 1660.0,
+      "right type rate": 0.962752206341188,
+      "wrong type rate": 0.024663477253142364,
+      "benign flagged and named": 339.0,
+      "benign flagged unknown": 41.0
+    }
+  },
+  "right_type_per_type": {
+    "multiclass": {
+      "Bot": 0.8194,
+      "DDoS": 0.9984,
+      "DoS GoldenEye": 0.9976,
+      "DoS Hulk": 0.9421,
+      "DoS Slowhttptest": 0.9904,
+      "DoS slowloris": 0.8505,
+      "FTP-Patator": 0.9907,
+      "Heartbleed": 0.0,
+      "Infiltration": 0.75,
+      "PortScan": 0.7781,
+      "SSH-Patator": 0.9814,
+      "Web Attack - Brute Force": 0.6803,
+      "Web Attack - Sql Injection": 0.4,
+      "Web Attack - XSS": 0.3969
+    },
+    "one_vs_rest": {
+      "Bot": 0.8194,
+      "DDoS": 0.9982,
+      "DoS GoldenEye": 0.9976,
+      "DoS Hulk": 0.9474,
+      "DoS Slowhttptest": 0.9895,
+      "DoS slowloris": 0.7772,
+      "FTP-Patator": 0.9789,
+      "Heartbleed": 0.0,
+      "Infiltration": 0.75,
+      "PortScan": 0.7398,
+      "SSH-Patator": 0.9239,
+      "Web Attack - Brute Force": 0.8844,
+      "Web Attack - Sql Injection": 0.4,
+      "Web Attack - XSS": 0.1221
+    }
+  }
+}

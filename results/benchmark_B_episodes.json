@@ -1,0 +1,401 @@
+{
+  "protocole": "B — dernier épisode de chaque type multi-épisodes en test (D23)",
+  "ecart_episode": 10000,
+  "min_lignes_dernier_episode": 30,
+  "min_part_train": 0.1,
+  "modele": "xgb",
+  "params": {
+    "learning_rate": 0.1,
+    "max_depth": 6,
+    "n_estimators": 300,
+    "scale_pos_weight": "ratio"
+  },
+  "tailles": {
+    "train": 1786081,
+    "val": 0,
+    "test": 445725
+  },
+  "episodes": [
+    {
+      "fichier": "Benign-Monday",
+      "type": "Benign",
+      "lignes": 458831,
+      "episodes": 1,
+      "tailles_episodes": [
+        458831
+      ],
+      "protocole": "séquentiel 80/20",
+      "lignes_test_avant_nettoyage": 91767
+    },
+    {
+      "fichier": "Botnet-Friday",
+      "type": "Benign",
+      "lignes": 174601,
+      "episodes": 1,
+      "tailles_episodes": [
+        174601
+      ],
+      "protocole": "séquentiel 80/20",
+      "lignes_test_avant_nettoyage": 34921
+    },
+    {
+      "fichier": "Botnet-Friday",
+      "type": "Bot",
+      "lignes": 1437,
+      "episodes": 2,
+      "tailles_episodes": [
+        2,
+        1435
+      ],
+      "protocole": "séquentiel 80/20 (épisodes trop déséquilibrés pour un holdout)",
+      "lignes_test_avant_nettoyage": 288
+    },
+    {
+      "fichier": "Bruteforce-Tuesday",
+      "type": "Benign",
+      "lignes": 380564,
+      "episodes": 1,
+      "tailles_episodes": [
+        380564
+      ],
+      "protocole": "séquentiel 80/20",
+      "lignes_test_avant_nettoyage": 76113
+    },
+    {
+      "fichier": "Bruteforce-Tuesday",
+      "type": "FTP-Patator",
+      "lignes": 5931,
+      "episodes": 2,
+      "tailles_episodes": [
+        5917,
+        14
+      ],
+      "protocole": "séquentiel 80/20 (épisodes trop déséquilibrés pour un holdout)",
+      "lignes_test_avant_nettoyage": 1187
+    },
+    {
+      "fichier": "Bruteforce-Tuesday",
+      "type": "SSH-Patator",
+      "lignes": 3219,
+      "episodes": 2,
+      "tailles_episodes": [
+        1685,
+        1534
+      ],
+      "protocole": "dernier épisode en test",
+      "lignes_test_avant_nettoyage": 1534
+    },
+    {
+      "fichier": "DDoS-Friday",
+      "type": "Benign",
+      "lignes": 93250,
+      "episodes": 1,
+      "tailles_episodes": [
+        93250
+      ],
+      "protocole": "séquentiel 80/20",
+      "lignes_test_avant_nettoyage": 18650
+    },
+    {
+      "fichier": "DDoS-Friday",
+      "type": "DDoS",
+      "lignes": 128014,
+      "episodes": 1,
+      "tailles_episodes": [
+        128014
+      ],
+      "protocole": "séquentiel 80/20",
+      "lignes_test_avant_nettoyage": 25603
+    },
+    {
+      "fichier": "DoS-Wednesday",
+      "type": "Benign",
+      "lignes": 391235,
+      "episodes": 1,
+      "tailles_episodes": [
+        391235
+      ],
+      "protocole": "séquentiel 80/20",
+      "lignes_test_avant_nettoyage": 78247
+    },
+    {
+      "fichier": "DoS-Wednesday",
+      "type": "DoS GoldenEye",
+      "lignes": 10286,
+      "episodes": 3,
+      "tailles_episodes": [
+        1116,
+        6,
+        9164
+      ],
+      "protocole": "dernier épisode en test",
+      "lignes_test_avant_nettoyage": 9164
+    },
+    {
+      "fichier": "DoS-Wednesday",
+      "type": "DoS Hulk",
+      "lignes": 172846,
+      "episodes": 1,
+      "tailles_episodes": [
+        172846
+      ],
+      "protocole": "séquentiel 80/20",
+      "lignes_test_avant_nettoyage": 34570
+    },
+    {
+      "fichier": "DoS-Wednesday",
+      "type": "DoS Slowhttptest",
+      "lignes": 5228,
+      "episodes": 1,
+      "tailles_episodes": [
+        5228
+      ],
+      "protocole": "séquentiel 80/20",
+      "lignes_test_avant_nettoyage": 1046
+    },
+    {
+      "fichier": "DoS-Wednesday",
+      "type": "DoS slowloris",
+      "lignes": 5385,
+      "episodes": 2,
+      "tailles_episodes": [
+        1,
+        5384
+      ],
+      "protocole": "séquentiel 80/20 (épisodes trop déséquilibrés pour un holdout)",
+      "lignes_test_avant_nettoyage": 1077
+    },
+    {
+      "fichier": "DoS-Wednesday",
+      "type": "Heartbleed",
+      "lignes": 11,
+      "episodes": 1,
+      "tailles_episodes": [
+        11
+      ],
+      "protocole": "séquentiel 80/20",
+      "lignes_test_avant_nettoyage": 3
+    },
+    {
+      "fichier": "Infiltration-Thursday",
+      "type": "Benign",
+      "lignes": 207594,
+      "episodes": 1,
+      "tailles_episodes": [
+        207594
+      ],
+      "protocole": "séquentiel 80/20",
+      "lignes_test_avant_nettoyage": 41519
+    },
+    {
+      "fichier": "Infiltration-Thursday",
+      "type": "Infiltration",
+      "lignes": 36,
+      "episodes": 2,
+      "tailles_episodes": [
+        18,
+        18
+      ],
+      "protocole": "séquentiel 80/20 (épisodes trop déséquilibrés pour un holdout)",
+      "lignes_test_avant_nettoyage": 8
+    },
+    {
+      "fichier": "Portscan-Friday",
+      "type": "Benign",
+      "lignes": 117566,
+      "episodes": 1,
+      "tailles_episodes": [
+        117566
+      ],
+      "protocole": "séquentiel 80/20",
+      "lignes_test_avant_nettoyage": 23514
+    },
+    {
+      "fichier": "Portscan-Friday",
+      "type": "PortScan",
+      "lignes": 1956,
+      "episodes": 4,
+      "tailles_episodes": [
+        7,
+        199,
+        123,
+        1627
+      ],
+      "protocole": "dernier épisode en test",
+      "lignes_test_avant_nettoyage": 1627
+    },
+    {
+      "fichier": "WebAttacks-Thursday",
+      "type": "Benign",
+      "lignes": 153677,
+      "episodes": 1,
+      "tailles_episodes": [
+        153677
+      ],
+      "protocole": "séquentiel 80/20",
+      "lignes_test_avant_nettoyage": 30736
+    },
+    {
+      "fichier": "WebAttacks-Thursday",
+      "type": "Web Attack - Brute Force",
+      "lignes": 1470,
+      "episodes": 1,
+      "tailles_episodes": [
+        1470
+      ],
+      "protocole": "séquentiel 80/20",
+      "lignes_test_avant_nettoyage": 294
+    },
+    {
+      "fichier": "WebAttacks-Thursday",
+      "type": "Web Attack - Sql Injection",
+      "lignes": 21,
+      "episodes": 1,
+      "tailles_episodes": [
+        21
+      ],
+      "protocole": "séquentiel 80/20",
+      "lignes_test_avant_nettoyage": 5
+    },
+    {
+      "fichier": "WebAttacks-Thursday",
+      "type": "Web Attack - XSS",
+      "lignes": 652,
+      "episodes": 1,
+      "tailles_episodes": [
+        652
+      ],
+      "protocole": "séquentiel 80/20",
+      "lignes_test_avant_nettoyage": 131
+    }
+  ],
+  "types_multi_episodes": [
+    "DoS GoldenEye",
+    "PortScan",
+    "SSH-Patator"
+  ],
+  "metriques": {
+    "f1_macro": 0.9836368869790233,
+    "recall_attaques": 0.9520885323438337,
+    "precision_attaques": 0.994377882699708,
+    "taux_fausses_alertes": 0.0011159625990010509,
+    "recall_moyen_par_type": 0.9249269412854738,
+    "recall_min_par_type": 0.687909209951986,
+    "pr_auc": 0.9941597889876334,
+    "roc_auc": 0.9984481847931611,
+    "tn": 368776,
+    "fp": 412,
+    "fn": 3667,
+    "tp": 72870
+  },
+  "per_type": {
+    "Bot": {
+      "n": 288,
+      "detectees": 230,
+      "recall": 0.7986111111111112
+    },
+    "DDoS": {
+      "n": 25603,
+      "detectees": 25564,
+      "recall": 0.9984767410069133
+    },
+    "DoS GoldenEye": {
+      "n": 9164,
+      "detectees": 6304,
+      "recall": 0.687909209951986
+    },
+    "DoS Hulk": {
+      "n": 34570,
+      "detectees": 34244,
+      "recall": 0.9905698582586058
+    },
+    "DoS Slowhttptest": {
+      "n": 1046,
+      "detectees": 1044,
+      "recall": 0.9980879541108987
+    },
+    "DoS slowloris": {
+      "n": 1077,
+      "detectees": 1070,
+      "recall": 0.9935004642525533
+    },
+    "FTP-Patator": {
+      "n": 1187,
+      "detectees": 1176,
+      "recall": 0.9907329401853412
+    },
+    "Heartbleed": {
+      "n": 3,
+      "detectees": 0,
+      "recall": 0.0
+    },
+    "Infiltration": {
+      "n": 8,
+      "detectees": 6,
+      "recall": 0.75
+    },
+    "PortScan": {
+      "n": 1627,
+      "detectees": 1291,
+      "recall": 0.7934849416103258
+    },
+    "SSH-Patator": {
+      "n": 1534,
+      "detectees": 1521,
+      "recall": 0.9915254237288136
+    },
+    "Web Attack - Brute Force": {
+      "n": 294,
+      "detectees": 294,
+      "recall": 1.0
+    },
+    "Web Attack - Sql Injection": {
+      "n": 5,
+      "detectees": 4,
+      "recall": 0.8
+    },
+    "Web Attack - XSS": {
+      "n": 131,
+      "detectees": 122,
+      "recall": 0.9312977099236641
+    }
+  },
+  "nouveaute_episodes_test": {
+    "DoS GoldenEye": {
+      "n": 2000,
+      "part_quasi_doublons": 0.002,
+      "distance_mediane": 0.661412924528122
+    },
+    "PortScan": {
+      "n": 1627,
+      "part_quasi_doublons": 0.027043638598647817,
+      "distance_mediane": 0.1321142464876175
+    },
+    "SSH-Patator": {
+      "n": 1534,
+      "part_quasi_doublons": 0.018252933507170794,
+      "distance_mediane": 0.041500044986605644
+    }
+  },
+  "comparaison_A_B": {
+    "DoS GoldenEye": {
+      "recall_A_test_officiel": 1.0,
+      "n_A": 2058,
+      "recall_B": 0.687909209951986,
+      "n_B": 9164
+    },
+    "PortScan": {
+      "recall_A_test_officiel": 0.9005102040816326,
+      "n_A": 392,
+      "recall_B": 0.7934849416103258,
+      "n_B": 1627
+    },
+    "SSH-Patator": {
+      "recall_A_test_officiel": 0.9813664596273292,
+      "n_A": 644,
+      "recall_B": 0.9915254237288136,
+      "n_B": 1534
+    }
+  },
+  "secondes": 49.5
+}

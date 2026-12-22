@@ -1,0 +1,14 @@
+{
+  "type_retire": "DDoS",
+  "flux_test": 25603,
+  "signales_etape1": 14618,
+  "part_signalee": 0.5709487169472327,
+  "multi_classe": {
+    "Bot": 11592,
+    "DoS Hulk": 3026
+  },
+  "un_contre_tous": {
+    "DoS Hulk": 14547,
+    "PortScan": 71
+  }
+}

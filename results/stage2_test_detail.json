@@ -1,0 +1,506 @@
+{
+  "pipeline_multi_classe": {
+    "accuracy": 0.9932668032092079,
+    "f1_macro": 0.8047748007098504,
+    "mean_recall_per_type": 0.8569026091238189,
+    "min_type_recall": 0.3969465648854962,
+    "false_alarms": 380,
+    "benign_flows": 369188
+  },
+  "etape2_seule_multi_classe": {
+    "right type rate": 0.9655454194276885,
+    "unknown rate": 0.0,
+    "wrong type rate": 0.03445458057231153,
+    "f1_macro_types": 0.8174231459702335,
+    "mean_recall_per_type": 0.8890538629863556,
+    "min_type_recall": 0.45038167938931295
+  },
+  "etape2_seule_par_type": {
+    "Bot": {
+      "n": 288,
+      "recall": 1.0,
+      "precision": 1.0
+    },
+    "DDoS": {
+      "n": 25603,
+      "recall": 0.9994141312,
+      "precision": 0.9980497699
+    },
+    "DoS GoldenEye": {
+      "n": 2058,
+      "recall": 0.9975704568,
+      "precision": 0.9344560765
+    },
+    "DoS Hulk": {
+      "n": 34570,
+      "recall": 0.9449811976,
+      "precision": 0.9994187292
+    },
+    "DoS Slowhttptest": {
+      "n": 1046,
+      "recall": 0.9923518164,
+      "precision": 0.7941851568
+    },
+    "DoS slowloris": {
+      "n": 1077,
+      "recall": 0.8514391829,
+      "precision": 0.9271991911
+    },
+    "FTP-Patator": {
+      "n": 1187,
+      "recall": 0.9907329402,
+      "precision": 0.9841004184
+    },
+    "Heartbleed": {
+      "n": 3,
+      "recall": 0.6666666667,
+      "precision": 1.0
+    },
+    "Infiltration": {
+      "n": 8,
+      "recall": 1.0,
+      "precision": 0.8888888889
+    },
+    "PortScan": {
+      "n": 392,
+      "recall": 0.8724489796,
+      "precision": 0.1897891232
+    },
+    "SSH-Patator": {
+      "n": 644,
+      "recall": 1.0,
+      "precision": 0.9862174579
+    },
+    "Web Attack - Brute Force": {
+      "n": 294,
+      "recall": 0.6802721088,
+      "precision": 0.6079027356
+    },
+    "Web Attack - Sql Injection": {
+      "n": 5,
+      "recall": 0.8,
+      "precision": 0.6666666667
+    },
+    "Web Attack - XSS": {
+      "n": 131,
+      "recall": 0.4503816794,
+      "precision": 0.2892156863
+    }
+  },
+  "par_type_multi_classe": {
+    "Bot": {
+      "n": 288,
+      "right type": 0.8194444444,
+      "missed": 52,
+      "unknown": 0,
+      "wrong type": 0
+    },
+    "DDoS": {
+      "n": 25603,
+      "right type": 0.9984376831,
+      "missed": 40,
+      "unknown": 0,
+      "wrong type": 0
+    },
+    "DoS GoldenEye": {
+      "n": 2058,
+      "right type": 0.9975704568,
+      "missed": 0,
+      "unknown": 0,
+      "wrong type": 5
+    },
+    "DoS Hulk": {
+      "n": 34570,
+      "right type": 0.9421463697,
+      "missed": 349,
+      "unknown": 0,
+      "wrong type": 1651
+    },
+    "DoS Slowhttptest": {
+      "n": 1046,
+      "right type": 0.9904397706,
+      "missed": 2,
+      "unknown": 0,
+      "wrong type": 8
+    },
+    "DoS slowloris": {
+      "n": 1077,
+      "right type": 0.8505106778,
+      "missed": 4,
+      "unknown": 0,
+      "wrong type": 157
+    },
+    "FTP-Patator": {
+      "n": 1187,
+      "right type": 0.9907329402,
+      "missed": 9,
+      "unknown": 0,
+      "wrong type": 2
+    },
+    "Heartbleed": {
+      "n": 3,
+      "right type": 0.0,
+      "missed": 3,
+      "unknown": 0,
+      "wrong type": 0
+    },
+    "Infiltration": {
+      "n": 8,
+      "right type": 0.75,
+      "missed": 2,
+      "unknown": 0,
+      "wrong type": 0
+    },
+    "PortScan": {
+      "n": 392,
+      "right type": 0.7780612245,
+      "missed": 39,
+      "unknown": 0,
+      "wrong type": 48
+    },
+    "SSH-Patator": {
+      "n": 644,
+      "right type": 0.9813664596,
+      "missed": 12,
+      "unknown": 0,
+      "wrong type": 0
+    },
+    "Web Attack - Brute Force": {
+      "n": 294,
+      "right type": 0.6802721088,
+      "missed": 0,
+      "unknown": 0,
+      "wrong type": 94
+    },
+    "Web Attack - Sql Injection": {
+      "n": 5,
+      "right type": 0.4,
+      "missed": 2,
+      "unknown": 0,
+      "wrong type": 1
+    },
+    "Web Attack - XSS": {
+      "n": 131,
+      "right type": 0.3969465649,
+      "missed": 9,
+      "unknown": 0,
+      "wrong type": 70
+    }
+  },
+  "par_type_un_contre_tous": {
+    "Bot": {
+      "n": 288,
+      "right type": 0.8194444444,
+      "missed": 52,
+      "unknown": 0,
+      "wrong type": 0
+    },
+    "DDoS": {
+      "n": 25603,
+      "right type": 0.9981642776,
+      "missed": 40,
+      "unknown": 7,
+      "wrong type": 0
+    },
+    "DoS GoldenEye": {
+      "n": 2058,
+      "right type": 0.9975704568,
+      "missed": 0,
+      "unknown": 1,
+      "wrong type": 4
+    },
+    "DoS Hulk": {
+      "n": 34570,
+      "right type": 0.9473821232,
+      "missed": 349,
+      "unknown": 161,
+      "wrong type": 1309
+    },
+    "DoS Slowhttptest": {
+      "n": 1046,
+      "right type": 0.9894837476,
+      "missed": 2,
+      "unknown": 1,
+      "wrong type": 8
+    },
+    "DoS slowloris": {
+      "n": 1077,
+      "right type": 0.7771587744,
+      "missed": 4,
+      "unknown": 40,
+      "wrong type": 196
+    },
+    "FTP-Patator": {
+      "n": 1187,
+      "right type": 0.9789385004,
+      "missed": 9,
+      "unknown": 16,
+      "wrong type": 0
+    },
+    "Heartbleed": {
+      "n": 3,
+      "right type": 0.0,
+      "missed": 3,
+      "unknown": 0,
+      "wrong type": 0
+    },
+    "Infiltration": {
+      "n": 8,
+      "right type": 0.75,
+      "missed": 2,
+      "unknown": 0,
+      "wrong type": 0
+    },
+    "PortScan": {
+      "n": 392,
+      "right type": 0.7397959184,
+      "missed": 39,
+      "unknown": 57,
+      "wrong type": 6
+    },
+    "SSH-Patator": {
+      "n": 644,
+      "right type": 0.9239130435,
+      "missed": 12,
+      "unknown": 37,
+      "wrong type": 0
+    },
+    "Web Attack - Brute Force": {
+      "n": 294,
+      "right type": 0.8843537415,
+      "missed": 0,
+      "unknown": 1,
+      "wrong type": 33
+    },
+    "Web Attack - Sql Injection": {
+      "n": 5,
+      "right type": 0.4,
+      "missed": 2,
+      "unknown": 0,
+      "wrong type": 1
+    },
+    "Web Attack - XSS": {
+      "n": 131,
+      "right type": 0.1221374046,
+      "missed": 9,
+      "unknown": 3,
+      "wrong type": 103
+    }
+  },
+  "totaux": {
+    "multiclass": {
+      "attacks": 67306,
+      "right type": 64747,
+      "missed by stage 1": 523,
+      "flagged, unknown": 0,
+      "flagged, wrong type": 2036,
+      "right type rate": 0.9619796154874751,
+      "wrong type rate": 0.030249903426143285,
+      "benign flagged and named": 380,
+      "benign flagged unknown": 0
+    },
+    "one_vs_rest": {
+      "attacks": 67306,
+      "right type": 64799,
+      "missed by stage 1": 523,
+      "flagged, unknown": 324,
+      "flagged, wrong type": 1660,
+      "right type rate": 0.962752206341188,
+      "wrong type rate": 0.024663477253142364,
+      "benign flagged and named": 339,
+      "benign flagged unknown": 41
+    }
+  },
+  "confusion_multi_classe": {
+    "Benign": {
+      "Benign": 368808,
+      "Bot": 149,
+      "DDoS": 9,
+      "DoS GoldenEye": 7,
+      "DoS Hulk": 43,
+      "DoS Slowhttptest": 128,
+      "DoS slowloris": 11,
+      "FTP-Patator": 1,
+      "Infiltration": 1,
+      "PortScan": 7,
+      "Web Attack - Brute Force": 18,
+      "Web Attack - XSS": 6
+    },
+    "Bot": {
+      "Benign": 52,
+      "Bot": 236
+    },
+    "DDoS": {
+      "Benign": 40,
+      "DDoS": 25563
+    },
+    "DoS GoldenEye": {
+      "DoS GoldenEye": 2053,
+      "DoS Slowhttptest": 5
+    },
+    "DoS Hulk": {
+      "Benign": 349,
+      "DDoS": 9,
+      "DoS GoldenEye": 141,
+      "DoS Hulk": 32570,
+      "DoS Slowhttptest": 18,
+      "DoS slowloris": 23,
+      "PortScan": 1418,
+      "Web Attack - Brute Force": 34,
+      "Web Attack - Sql Injection": 1,
+      "Web Attack - XSS": 7
+    },
+    "DoS Slowhttptest": {
+      "Benign": 2,
+      "DoS Slowhttptest": 1036,
+      "DoS slowloris": 7,
+      "Web Attack - XSS": 1
+    },
+    "DoS slowloris": {
+      "Benign": 4,
+      "DoS GoldenEye": 1,
+      "DoS Slowhttptest": 152,
+      "DoS slowloris": 916,
+      "Web Attack - Brute Force": 3,
+      "Web Attack - XSS": 1
+    },
+    "FTP-Patator": {
+      "Benign": 9,
+      "DoS Slowhttptest": 1,
+      "DoS slowloris": 1,
+      "FTP-Patator": 1176
+    },
+    "Heartbleed": {
+      "Benign": 3
+    },
+    "Infiltration": {
+      "Benign": 2,
+      "Infiltration": 6
+    },
+    "PortScan": {
+      "Benign": 39,
+      "DoS Hulk": 4,
+      "DoS Slowhttptest": 2,
+      "DoS slowloris": 19,
+      "FTP-Patator": 19,
+      "PortScan": 305,
+      "Web Attack - Brute Force": 2,
+      "Web Attack - XSS": 2
+    },
+    "SSH-Patator": {
+      "Benign": 12,
+      "SSH-Patator": 632
+    },
+    "Web Attack - Brute Force": {
+      "PortScan": 1,
+      "Web Attack - Brute Force": 200,
+      "Web Attack - XSS": 93
+    },
+    "Web Attack - Sql Injection": {
+      "Benign": 2,
+      "DoS GoldenEye": 1,
+      "Web Attack - Sql Injection": 2
+    },
+    "Web Attack - XSS": {
+      "Benign": 9,
+      "DoS Slowhttptest": 1,
+      "PortScan": 1,
+      "Web Attack - Brute Force": 68,
+      "Web Attack - XSS": 52
+    }
+  },
+  "confusion_un_contre_tous": {
+    "Benign": {
+      "Benign": 368808,
+      "Bot": 144,
+      "DDoS": 3,
+      "DoS Hulk": 43,
+      "DoS Slowhttptest": 118,
+      "DoS slowloris": 10,
+      "FTP-Patator": 1,
+      "PortScan": 3,
+      "Unknown": 41,
+      "Web Attack - Brute Force": 17
+    },
+    "Bot": {
+      "Benign": 52,
+      "Bot": 236
+    },
+    "DDoS": {
+      "Benign": 40,
+      "DDoS": 25556,
+      "Unknown": 7
+    },
+    "DoS GoldenEye": {
+      "DoS GoldenEye": 2053,
+      "DoS Slowhttptest": 4,
+      "Unknown": 1
+    },
+    "DoS Hulk": {
+      "Benign": 349,
+      "DoS GoldenEye": 141,
+      "DoS Hulk": 32751,
+      "DoS Slowhttptest": 10,
+      "PortScan": 1128,
+      "Unknown": 161,
+      "Web Attack - Brute Force": 21,
+      "Web Attack - XSS": 9
+    },
+    "DoS Slowhttptest": {
+      "Benign": 2,
+      "DoS Slowhttptest": 1035,
+      "DoS slowloris": 7,
+      "Unknown": 1,
+      "Web Attack - Brute Force": 1
+    },
+    "DoS slowloris": {
+      "Benign": 4,
+      "DoS GoldenEye": 1,
+      "DoS Slowhttptest": 195,
+      "DoS slowloris": 837,
+      "Unknown": 40
+    },
+    "FTP-Patator": {
+      "Benign": 9,
+      "FTP-Patator": 1162,
+      "Unknown": 16
+    },
+    "Heartbleed": {
+      "Benign": 3
+    },
+    "Infiltration": {
+      "Benign": 2,
+      "Infiltration": 6
+    },
+    "PortScan": {
+      "Benign": 39,
+      "DoS Hulk": 2,
+      "PortScan": 290,
+      "Unknown": 57,
+      "Web Attack - Brute Force": 3,
+      "Web Attack - XSS": 1
+    },
+    "SSH-Patator": {
+      "Benign": 12,
+      "SSH-Patator": 595,
+      "Unknown": 37
+    },
+    "Web Attack - Brute Force": {
+      "Unknown": 1,
+      "Web Attack - Brute Force": 260,
+      "Web Attack - XSS": 33
+    },
+    "Web Attack - Sql Injection": {
+      "Benign": 2,
+      "DoS GoldenEye": 1,
+      "Web Attack - Sql Injection": 2
+    },
+    "Web Attack - XSS": {
+      "Benign": 9,
+      "PortScan": 1,
+      "Unknown": 3,
+      "Web Attack - Brute Force": 102,
+      "Web Attack - XSS": 16
+    }
+  }
+}

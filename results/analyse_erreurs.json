@@ -1,0 +1,159 @@
+{
+  "fn_par_type": {
+    "DoS Hulk": 349,
+    "Bot": 52,
+    "DDoS": 40,
+    "PortScan": 39,
+    "SSH-Patator": 12,
+    "FTP-Patator": 9,
+    "Web Attack - XSS": 9,
+    "DoS slowloris": 4,
+    "Heartbleed": 3,
+    "DoS Slowhttptest": 2,
+    "Infiltration": 2,
+    "Web Attack - Sql Injection": 2
+  },
+  "fp_par_fichier": {
+    "Portscan-Friday": 87,
+    "DoS-Wednesday": 86,
+    "Benign-Monday": 53,
+    "Bruteforce-Tuesday": 50,
+    "Infiltration-Thursday": 49,
+    "Botnet-Friday": 25,
+    "WebAttacks-Thursday": 22,
+    "DDoS-Friday": 8
+  },
+  "synthese_par_groupe": {
+    "FN (attaque manquée)": {
+      "n": 523,
+      "score_median": 0.022631540894508362,
+      "part_score_entre_0.2_et_0.8": 0.34990439770554493,
+      "dist_mediane_attaque_vue": 3.3924827575683594,
+      "dist_mediane_benign_vu": 1.9797852039337158,
+      "part_plus_proche_d_un_benign": 0.8680688336520076,
+      "part_loin_de_tout(>1)": 0.7170172084130019
+    },
+    "TP (attaque détectée, échantillon)": {
+      "n": 3000,
+      "score_median": 0.9999979138374329,
+      "part_score_entre_0.2_et_0.8": 0.006333333333333333,
+      "dist_mediane_attaque_vue": 0.06510308012366295,
+      "dist_mediane_benign_vu": 3.211944341659546,
+      "part_plus_proche_d_un_benign": 0.029,
+      "part_loin_de_tout(>1)": 0.005666666666666667
+    },
+    "FP (fausse alerte)": {
+      "n": 380,
+      "score_median": 0.8823061585426331,
+      "part_score_entre_0.2_et_0.8": 0.4026315789473684,
+      "dist_mediane_attaque_vue": 0.004921116633340716,
+      "dist_mediane_benign_vu": 0.00295455614104867,
+      "part_plus_proche_d_un_benign": 0.4473684210526316,
+      "part_loin_de_tout(>1)": 0.031578947368421054
+    },
+    "TN (benign correct, échantillon)": {
+      "n": 3000,
+      "score_median": 4.3347802147764014e-07,
+      "part_score_entre_0.2_et_0.8": 0.0006666666666666666,
+      "dist_mediane_attaque_vue": 5.849653005599976,
+      "dist_mediane_benign_vu": 0.02754610124975443,
+      "part_plus_proche_d_un_benign": 0.999,
+      "part_loin_de_tout(>1)": 0.007666666666666666
+    }
+  },
+  "conflits_etiquette": {
+    "FN_dont_jumeau_benign_vu": 1,
+    "FP_dont_jumeau_attaque_vu": 32
+  },
+  "position_des_manquees": {
+    "DoS Hulk": {
+      "n_manquees": 349,
+      "quartiles_position_relative": [
+        0.585,
+        0.86,
+        0.994
+      ],
+      "part_en_blocs": 0.6819484240687679
+    },
+    "Bot": {
+      "n_manquees": 52,
+      "quartiles_position_relative": [
+        0.516,
+        0.835,
+        0.924
+      ],
+      "part_en_blocs": 0.28846153846153844
+    },
+    "PortScan": {
+      "n_manquees": 39,
+      "quartiles_position_relative": [
+        0.421,
+        0.462,
+        0.937
+      ],
+      "part_en_blocs": 0.10256410256410256
+    },
+    "DDoS": {
+      "n_manquees": 40,
+      "quartiles_position_relative": [
+        0.974,
+        0.98,
+        0.986
+      ],
+      "part_en_blocs": 0.925
+    }
+  },
+  "top_features_gain": [
+    "Bwd Packet Length Std",
+    "Avg Packet Size",
+    "PSH Flag Count",
+    "Bwd Packets/s",
+    "Fwd IAT Std",
+    "Fwd Packet Length Max",
+    "Fwd Packets Length Total",
+    "Bwd Packets Length Total"
+  ],
+  "medianes_features": {
+    "Hulk manquées (FN)": {
+      "Bwd Packet Length Std": 0.0,
+      "Avg Packet Size": 0.0,
+      "PSH Flag Count": 0.0,
+      "Bwd Packets/s": 0.0,
+      "Fwd IAT Std": 3566.646484375,
+      "Fwd Packet Length Max": 0.0,
+      "Fwd Packets Length Total": 0.0,
+      "Bwd Packets Length Total": 0.0
+    },
+    "Hulk détectées (TP)": {
+      "Bwd Packet Length Std": 1760.5972900390625,
+      "Avg Packet Size": 851.2857055664062,
+      "PSH Flag Count": 0.0,
+      "Bwd Packets/s": 0.06108269840478897,
+      "Fwd IAT Std": 34500000.0,
+      "Fwd Packet Length Max": 321.0,
+      "Fwd Packets Length Total": 329.0,
+      "Bwd Packets Length Total": 11595.0
+    },
+    "Fausses alertes (FP)": {
+      "Bwd Packet Length Std": 0.0,
+      "Avg Packet Size": 0.0,
+      "PSH Flag Count": 1.0,
+      "Bwd Packets/s": 0.19967101514339447,
+      "Fwd IAT Std": 3358.403564453125,
+      "Fwd Packet Length Max": 0.0,
+      "Fwd Packets Length Total": 0.0,
+      "Bwd Packets Length Total": 0.0
+    },
+    "Benign correct (TN)": {
+      "Bwd Packet Length Std": 0.0,
+      "Avg Packet Size": 76.01470947265625,
+      "PSH Flag Count": 0.0,
+      "Bwd Packets/s": 63.441715240478516,
+      "Fwd IAT Std": 0.0,
+      "Fwd Packet Length Max": 37.0,
+      "Fwd Packets Length Total": 70.0,
+      "Bwd Packets Length Total": 182.0
+    }
+  },
+  "secondes": 43.4
+}

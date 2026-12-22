@@ -1,0 +1,50 @@
+{
+  "date_utc": "2026-10-31T13:46:04+00:00",
+  "modele": "xgb",
+  "params": {
+    "learning_rate": 0.1,
+    "max_depth": 6,
+    "n_estimators": 300,
+    "scale_pos_weight": "ratio"
+  },
+  "fichier_modele": "model.json",
+  "scale_pos_weight_train_plus_val": 5.669410742014815,
+  "seuil_de_decision": 0.5,
+  "entraine_sur": "train + validation",
+  "lignes_entrainement": 1795312,
+  "protocole": "split séquentiel par (fichier, type) 64/16/20",
+  "selection": "meilleure config de grid_small.csv (F1 macro arrondi, puis recall moyen par type, puis fausses alertes)",
+  "metriques_validation": {
+    "f1_macro": 0.996883197553457,
+    "recall_attaques": 0.9952078457595007,
+    "precision_attaques": 0.9942475412878085,
+    "taux_fausses_alertes": 0.0010489593308316218,
+    "recall_moyen_par_type": 0.9129030585103739,
+    "pr_auc": 0.9981073894691632
+  },
+  "n_features": 77,
+  "random_state": 42,
+  "versions": {
+    "python": "3.12.3",
+    "pandas": "3.1.0",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1"
+  },
+  "temps_entrainement_s": 36.3,
+  "evaluation_test": {
+    "f1_macro": 0.9960309901154931,
+    "recall_attaques": 0.9922295189136184,
+    "precision_attaques": 0.9943421228950464,
+    "taux_fausses_alertes": 0.0010292858922825226,
+    "recall_moyen_par_type": 0.9643411669551356,
+    "recall_min_par_type": 0.8194444444444444,
+    "pr_auc": 0.998962924438368,
+    "roc_auc": 0.9997178493290569,
+    "tn": 368808,
+    "fp": 380,
+    "fn": 523,
+    "tp": 66783,
+    "date_utc": "2026-10-31T13:47:29+00:00"
+  }
+}

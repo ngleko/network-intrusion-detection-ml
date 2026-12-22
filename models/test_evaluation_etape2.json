@@ -1,0 +1,50 @@
+{
+  "stage2_model": "XGBoost (balanced weights)",
+  "pipeline": {
+    "accuracy": 0.9932668032092079,
+    "f1_macro": 0.8047748007098504,
+    "mean_recall_per_type": 0.8569026091238189,
+    "min_type_recall": 0.3969465648854962,
+    "false_alarms": 380,
+    "benign_flows": 369188
+  },
+  "binary_stage1": {
+    "f1_macro": 0.9960309901154931,
+    "attack_recall": 0.9922295189136184,
+    "attack_precision": 0.9943421228950464,
+    "false_alarm_rate": 0.0010292858922825226,
+    "pr_auc": 0.998962924438368,
+    "confusion": [
+      [
+        368808,
+        380
+      ],
+      [
+        523,
+        66783
+      ]
+    ]
+  },
+  "stage2_alone": {
+    "accuracy": 0.9655454194276885,
+    "f1_macro_types": 0.8174231459702335,
+    "mean_recall_per_type": 0.8890538629863556,
+    "min_type_recall": 0.45038167938931295
+  },
+  "recall_per_type": {
+    "Bot": 0.8194,
+    "DDoS": 0.9984,
+    "DoS GoldenEye": 0.9976,
+    "DoS Hulk": 0.9421,
+    "DoS Slowhttptest": 0.9904,
+    "DoS slowloris": 0.8505,
+    "FTP-Patator": 0.9907,
+    "Heartbleed": 0.0,
+    "Infiltration": 0.75,
+    "PortScan": 0.7781,
+    "SSH-Patator": 0.9814,
+    "Web Attack - Brute Force": 0.6803,
+    "Web Attack - Sql Injection": 0.4,
+    "Web Attack - XSS": 0.3969
+  }
+}
