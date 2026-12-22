@@ -687,7 +687,7 @@ network-intrusion-detection-ml/
 ├── models/               modèles finaux, features, fiches, verrous du test
 ├── examples/             16 flux du test pour la démonstration
 ├── tests/                tests unitaires et d'intégration
-├── docs/                 ce rapport et la présentation
+├── docs/                 ce rapport
 └── Dockerfile            image de l'API
 ```
 

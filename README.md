@@ -43,7 +43,7 @@
 | **La solution** | Un pipeline en **deux étapes** sur les 77 statistiques d'un flux réseau : un **détecteur XGBoost** répond BENIGN ou ATTACK, puis un **classifieur multi-classe** nomme l'attaque parmi 13 types. Le tout est utilisable en ligne de commande et par une **API FastAPI** conteneurisée. |
 | **La méthode** | Un **protocole d'évaluation sans fuite** : découpage chronologique par type d'attaque, retrait des doublons entre jeux, choix du modèle sur une validation, test évalué **une seule fois** et verrouillé. |
 | **Les résultats** | **99,22 %** des attaques détectées avec **0,10 %** de fausses alertes (F1 macro **0,996**) ; **96,2 %** des attaques détectées **et** correctement nommées. La généralisation est mesurée à part : nouvelle session d'une attaque connue, type d'attaque jamais vu. |
-| **Le cadre** | Projet de groupe du cours *Principes fondamentaux des architectures IA* (EPITA Rennes ING3 Promo 2027, S9) : concevoir un prototype d'application d'IA, des données jusqu'à l'inférence. |
+| **Le cadre** | Projet de groupe du cours *Principes fondamentaux des architectures IA* (EPITA Rennes ING3 Promo 2027, S9), encadré par **Benjamin MARRAIS** : concevoir un prototype d'application d'IA, des données jusqu'à l'inférence. |
 
 ## Sommaire
 
@@ -264,7 +264,7 @@ network-intrusion-detection-ml/
 ├── results/                 résultats des expériences
 ├── tests/                   tests unitaires et d'intégration
 ├── data/download.py         téléchargement du dataset
-├── docs/                    rapport et présentation
+├── docs/                    rapport du projet
 ├── subject/                 sujet du projet
 └── Dockerfile               image de l'API
 ```
@@ -295,7 +295,6 @@ Recherche bibliographique, rapport et soutenance réalisés ensemble.
 ## Documentation
 
 - [Rapport complet](docs/rapport.pdf) ([version Markdown](docs/rapport.md)) : problème, données, modèles, protocole, résultats détaillés, limites et références.
-- [Présentation](docs/Presentation.pdf) de la soutenance.
 - [Sujet du projet](subject/projet.pdf).
 
 **Références principales :** Sharafaldin et al. (2018), *Toward Generating a New Intrusion Detection Dataset*, ICISSP ; Arp et al. (2022), *Dos and Don'ts of Machine Learning in Computer Security*, USENIX Security ; Engelen et al. (2021), *Troubleshooting an Intrusion Detection Dataset: the CICIDS2017 Case Study*, IEEE SPW ; Rosay et al. (2022), *Network Intrusion Detection: A Comprehensive Analysis of CIC-IDS2017*, ICISSP ; Chen et Guestrin (2016), *XGBoost*, KDD ; Grinsztajn et al. (2022), *Why do tree-based models still outperform deep learning on tabular data?*, NeurIPS.
